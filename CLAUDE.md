@@ -1,0 +1,3 @@
+- this is the landing page for Lapel, a B2B startup that specializes in unifying user data to create the best possible user experience for end users
+- heading is "Neighborhood hospitality at enterprise scale"
+- Lapel's branding is modern and minimalistic, with no primary color, only grays. They use a serif display font and Inter for body.
