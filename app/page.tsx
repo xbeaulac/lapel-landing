@@ -37,9 +37,10 @@ export default function Home() {
               href="https://x.com/lapel"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm font-medium text-stone-700 hover:text-stone-900"
+              className="flex items-center gap-2 text-sm font-medium text-stone-700 hover:text-stone-900"
             >
-              Follow Lapel on X
+              <span>Follow Lapel on</span>
+              <img src="/x.svg" alt="X" className="h-3.5 w-3.5" />
             </a>
           </nav>
         </div>
@@ -89,8 +90,18 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section className="relative z-10 px-6 py-20 md:px-12 md:py-32 lg:px-16 lg:py-40">
+      <section className="relative z-10 px-6 pt-16 pb-32">
         <div className="mx-auto max-w-2xl space-y-12">
+          <motion.h2
+            className="font-serif text-3xl font-semibold tracking-tight text-stone-900 md:text-4xl"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 4.8, duration: 0.5 }}
+          >
+            Neighborhood hospitality
+            <br />
+            at enterprise scale.
+          </motion.h2>
           <motion.div
             className="space-y-6"
             initial={{ opacity: 0, y: 20 }}
@@ -168,9 +179,9 @@ export default function Home() {
             </p>
             <div className="pt-4">
               <p className="text-lg text-stone-900 leading-relaxed md:text-xl font-medium mb-6">
-                Interested in early access? We'd love to hear from you.
+                We'd love to hear from you.
               </p>
-              <Button variant={"default"}>Get in touch</Button>
+              <Button variant={"default"}>Get early access</Button>
             </div>
           </motion.div>
         </div>
@@ -193,9 +204,9 @@ export default function Home() {
               href="https://x.com/lapel"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm text-stone-600 hover:text-stone-900"
+              className="flex items-center text-sm text-stone-600 hover:text-stone-900"
             >
-              X
+              <img src="/x.svg" alt="X" className="h-3.5 w-3.5" />
             </a>
           </div>
         </div>

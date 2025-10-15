@@ -25,7 +25,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${stixTwoText.variable} antialiased`}>{children}</body>
+      <body
+        className={`${inter.variable} ${stixTwoText.variable} antialiased bg-stone-100`}
+      >
+        {children}
+      </body>
     </html>
   );
 }
