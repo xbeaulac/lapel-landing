@@ -188,7 +188,7 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="relative z-10 border-t border-stone-300 px-6 py-8 md:px-12">
+      <footer className="relative z-10 border-stone-300 px-6 py-8 md:px-12">
         <div className="mx-auto flex max-w-5xl items-center justify-between">
           <p className="text-sm text-stone-600">
             © 2025 Lapel. All rights reserved.
