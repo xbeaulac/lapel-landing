@@ -67,7 +67,7 @@ export default function Home() {
             </motion.span>
           </h1>
           <motion.p
-            className="mt-8 max-w-2xl text-lg text-stone-600 md:text-xl"
+            className="mt-4 max-w-2xl text-lg text-stone-600 md:text-xl"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 4, duration: 0.5 }}
@@ -76,7 +76,7 @@ export default function Home() {
             organization, enabling personalized service at scale.
           </motion.p>
           <motion.div
-            className="mt-16"
+            className="mt-12"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 4.5, duration: 0.5 }}
@@ -87,6 +87,119 @@ export default function Home() {
           </motion.div>
         </div>
       </section>
+
+      {/* About Section */}
+      <section className="relative z-10 px-6 py-20 md:px-12 md:py-32 lg:px-16 lg:py-40">
+        <div className="mx-auto max-w-2xl space-y-12">
+          <motion.div
+            className="space-y-6"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 5, duration: 0.5 }}
+          >
+            <p className="text-lg text-stone-700 leading-relaxed md:text-xl">
+              Service used to be personal and straightforward. Offline, like at
+              a neighborhood coffee shop, it still is.
+            </p>
+            <p className="text-lg text-stone-700 leading-relaxed md:text-xl">
+              But online, it's become a numbers game: tracked, optimized, and
+              disconnected from the customer on the other side.
+            </p>
+          </motion.div>
+
+          <motion.div
+            className="space-y-6"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 5.3, duration: 0.5 }}
+          >
+            <p className="text-lg text-stone-700 leading-relaxed md:text-xl">
+              The fundamentals haven't changed. Great service still means
+              listening to people, remembering who they are, and making every
+              interaction count.
+            </p>
+            <p className="text-lg text-stone-700 leading-relaxed md:text-xl">
+              The hard part is doing it at scale. And today's tools weren't
+              built for that.
+            </p>
+          </motion.div>
+
+          <motion.div
+            className="space-y-6 pt-8"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 5.6, duration: 0.5 }}
+          >
+            <p className="text-lg text-stone-900 leading-relaxed md:text-xl font-medium">
+              Lapel builds infrastructure to power every customer interaction on
+              the internet.
+            </p>
+            <p className="text-lg text-stone-700 leading-relaxed md:text-xl">
+              Our platform quietly unifies data from disparate systems into a
+              complete, real-time picture of every account, then turns that
+              insight into coordinated action.
+            </p>
+          </motion.div>
+
+          <motion.div
+            className="space-y-6"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 5.9, duration: 0.5 }}
+          >
+            <p className="text-lg text-stone-700 leading-relaxed md:text-xl">
+              The result? Faster decisions, proactive engagement, and service
+              that feels as personal as your favorite neighborhood shop.
+            </p>
+            <p className="text-lg text-stone-900 leading-relaxed md:text-xl font-medium">
+              We call it hospitality at scale.
+            </p>
+          </motion.div>
+
+          <motion.div
+            className="space-y-8 pt-12"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 6.2, duration: 0.5 }}
+          >
+            <p className="text-lg text-stone-700 leading-relaxed md:text-xl">
+              Today, our team is working alongside select partners to bring
+              craft and care to the entire customer journey.
+            </p>
+            <div className="pt-4">
+              <p className="text-lg text-stone-900 leading-relaxed md:text-xl font-medium mb-6">
+                Interested in early access? We'd love to hear from you.
+              </p>
+              <Button variant={"default"}>Get in touch</Button>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="relative z-10 border-t border-stone-300 px-6 py-8 md:px-12">
+        <div className="mx-auto flex max-w-5xl items-center justify-between">
+          <p className="text-sm text-stone-600">
+            © 2025 Lapel. All rights reserved.
+          </p>
+          <div className="flex items-center gap-6">
+            <a
+              href="#careers"
+              className="text-sm text-stone-600 hover:text-stone-900"
+            >
+              Careers
+            </a>
+            <a
+              href="https://x.com/lapel"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm text-stone-600 hover:text-stone-900"
+            >
+              X
+            </a>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
